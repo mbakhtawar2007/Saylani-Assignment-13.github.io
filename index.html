@@ -8,50 +8,32 @@
 </head>
 
 <body>
-    <h1>JavaScript Variables for Numbers - Assignment #3</h1>
-    <hr>
 
     <div id="output"></div>
 
     <script>
-        // --- Question 1: Declare and show age in an alert box ---
 
-        let age = 30;
-        document.write("<h3>Question 1 Output:</h3>");
-        document.write("<p>I am " + age + " years old</p>");
-        document.write("<hr>");
+        // 1. Declare and initialize the age variable
+        let age = 14;
 
+        alert("I am " + age + " years old");
 
-        // --- Question 2: Track and show number of site visits ---
-
-        let numberOfVisits = 42;
-
-        document.write("<h3>Question 2 Output:</h3>");
-        document.write("<p>You have visited this site " + numberOfVisits + " times</p>");
-        document.write("<hr>");
+        // 2. Declare and initialize a variable to track visits
+        let numberOfVisits = 21;
+        alert("You have visited this site " + numberOfVisits + " times");
 
 
-        // --- Question 3: Declare and show birth year and data type ---
-
-        let birthYear = 1995;
-
-        document.write("<h3>Question 3 Output:</h3>");
-        document.write("<p>My birth year is " + birthYear + "</p>");
-        document.write("<p>Data type of my declared variable is " + typeof birthYear + "</p>");
-        document.write("<hr>");
+        // 3. Declare and initialize the birthYear variable
+        let birthYear = 1990;
+        document.write("My birth year is " + birthYear + "<br>");
+        document.write("Data type of my declared variable is " + typeof birthYear + "<br> <br> <br>");
 
 
-        // --- Question 4: Store and show clothing store order details ---
-
-        let visitorName = "John Doe"; // Example Visitor's name [cite: 29] (Using "Sami Khan" is also valid [cite: 35])
-        let productTitle = "T-shirt"; // Example Product title [cite: 30]
-        let quantity = 5; // Example Quantity [cite: 31] (e.g., 3 in the PDF [cite: 35])
-
-        let orderMessage = visitorName + " ordered " + quantity + " " + productTitle + "(s) on XYZ Clothing store";
-
-        document.write("<h3>Question 4 Output:</h3>");
-        document.write("<p>" + orderMessage + "</p>"); // Expected output: "John Doe ordered 5 T-shirt(s) on XYZ Clothing store" [cite: 32]
-        document.write("<hr>");
+        // 4. Declare variables to store order information
+        let visitorName = "Sami Khan";
+        let productTitle = "T-Shirt";
+        let quantity = 3;
+        document.write(visitorName + " ordered " + quantity + " " + productTitle + "(s) on XYZ Clothing store");
 
     </script>
 </body>
